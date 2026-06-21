@@ -1,0 +1,42 @@
+[project]
+name = "Agent-S"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Antonio Reid", email = "read.musik@gmail.com"},
+]
+dependencies = [
+    "numpy",
+    "backoff",
+    "pandas",
+    "openai",
+    "anthropic",
+    "fastapi>=0.115.12",
+    "uvicorn",
+    "paddleocr",
+    "paddlepaddle",
+    "together",
+    "scikit-learn",
+    "websockets",
+    "tiktoken",
+    "pyautogui>=0.9.54",
+    "toml",
+    "black",
+    "pytesseract",
+    "pyobjc; platform_system == \"Darwin\"",
+    "pywinauto; platform_system == \"Windows\"",
+    "pywin32; platform_system == \"Windows\"",
+    "setuptools>=80.3.1",
+    "gui-agents>=0.2.3",
+]
+requires-python = ">=3.12"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true

@@ -3,33 +3,33 @@ We support the following APIs for MLLM inference: OpenAI, Anthropic, Gemini, Azu
 1. OpenAI
 
 ```
-export OPENAI_API_KEY=<YOUR_API_KEY>
+#export OPENAI_API_KEY=<YOUR_API_KEY>
 ```
 
 2. Anthropic
 
 ```
-export ANTHROPIC_API_KEY=<YOUR_API_KEY>
+#export ANTHROPIC_API_KEY=<YOUR_API_KEY>
 ```
 
 3. Gemini
 
 ```
-export GEMINI_API_KEY=<YOUR_API_KEY>
+export GEMINI_API_KEYAIzaSyCrxLYiM2YPzFbDPEnjbwe_BZ1pMEwjWyY
 export GEMINI_ENDPOINT_URL="https://generativelanguage.googleapis.com/v1beta/openai/"
 ```
 
 4. OpenAI on Azure
 
 ```
-export AZURE_OPENAI_API_BASE=<DEPLOYMENT_NAME>
-export AZURE_OPENAI_API_KEY=<YOUR_API_KEY>
+#export AZURE_OPENAI_API_BASE=<DEPLOYMENT_NAME>
+#export AZURE_OPENAI_API_KEY=<YOUR_API_KEY>
 ```
 
 5. vLLM for Local Models
 
 ```
-export vLLM_ENDPOINT_URL=<YOUR_DEPLOYMENT_URL>
+#export vLLM_ENDPOINT_URL=<YOUR_DEPLOYMENT_URL>
 ```
 
 Alternatively you can directly pass the API keys into the engine_params argument while instantating the agent.
@@ -37,7 +37,7 @@ Alternatively you can directly pass the API keys into the engine_params argument
 6. Open Router
 
 ```
-export OPENROUTER_API_KEY=<YOUR_API_KEY>
+export OPENROUTER_API_KEY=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
 export OPEN_ROUTER_ENDPOINT_URL="https://openrouter.ai/api/v1"
 ```
 
@@ -46,7 +46,7 @@ from gui_agents.s2.agents.agent_s import AgentS2
 
 engine_params = {
     "engine_type": 'anthropic', # Allowed Values: 'openai', 'anthropic', 'gemini', 'azure_openai', 'vllm', 'open_router'
-    "model": 'claude-3-5-sonnet-20240620', # Allowed Values: Any Vision and Language Model from the supported APIs
+    "model": 'gemini-2.5-flash-preview-04-17:thinking', # Allowed Values: Any Vision and Language Model from the supported APIs
 }
 agent = AgentS2(
     engine_params,
@@ -65,7 +65,7 @@ from gui_agents.core.mllm import LMMAgent
 
 engine_params = {
     "engine_type": 'anthropic', # Allowed Values: 'openai', 'anthropic', 'gemini', 'azure_openai', 'vllm', 'open_router'
-    "model": 'claude-3-5-sonnet-20240620', # Allowed Values: Any Vision and Language Model from the supported APIs
+    "model": 'gemini-2.0-flash-thinking-exp-01-21', # Allowed Values: Any Vision and Language Model from the supported APIs
     }
 agent = LMMAgent(
     engine_params=engine_params,
